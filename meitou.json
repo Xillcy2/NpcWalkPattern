@@ -1,0 +1,8 @@
+{
+  "id": "NpcWalkPattern",
+  "apiVersion": 6,
+  "version": "1.4.0",
+  "gameVersion": ">=0.27.1",
+  "assemblies": ["NpcWalkPattern.dll"],
+  "entry": "NpcWalkPattern.NpcWalkPatternMod"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "NpcWalkPatternProbe",
+  "apiVersion": 6,
+  "version": "0.1.0",
+  "gameVersion": ">=0.27.0",
+  "assemblies": ["NpcWalkPatternProbe.dll"],
+  "entry": "NpcWalkPatternProbe.ProbeMod"
+}
